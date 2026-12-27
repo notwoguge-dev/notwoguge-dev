@@ -53,11 +53,11 @@ Hi, I'm **yanggggg** — an indie developer passionate about crafting lightweigh
 
 <div align="center">
 
-<!-- GitHub 统计卡片（自动适配深浅色模式） -->
+<!-- GitHub 统计卡片（GitHub Actions 自托管每日生成，自动适配深浅色模式） -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=notwoguge-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=34D399&text_color=C9D1D9&include_all_commits=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=notwoguge-dev&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0284C7&icon_color=059669&text_color=334155&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=notwoguge-dev&show_icons=true&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notwoguge-dev/notwoguge-dev/output/github-stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/notwoguge-dev/notwoguge-dev/output/github-stats-light.svg" />
+  <img height="165" src="https://raw.githubusercontent.com/notwoguge-dev/notwoguge-dev/output/github-stats-dark.svg" alt="GitHub Stats" />
 </picture>
 &nbsp;
 <picture>
