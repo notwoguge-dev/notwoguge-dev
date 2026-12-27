@@ -1,0 +1,128 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 40) rotate(25) scale(420 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 220) rotate(-20) scale(440 240)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 130) scale(360 180)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-grad" x1="360" y1="70" x2="840" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <linearGradient id="wave-1" x1="0" y1="200" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .float-slow {
+      animation: floatSlow 7s ease-in-out infinite;
+    }
+    .float-alt {
+      animation: floatAlt 9s ease-in-out infinite;
+    }
+    .pulse-dot {
+      animation: pulseDot 2.8s ease-in-out infinite;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes floatAlt {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(7px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <g clip-path="url(#clip-dark)">
+    <!-- Base gradient & subtle grid -->
+    <rect width="1200" height="260" fill="url(#bg-dark)"/>
+    <rect width="1200" height="260" fill="url(#grid-dark)"/>
+
+    <!-- Ambient glows -->
+    <g class="float-slow">
+      <rect width="1200" height="260" fill="url(#glow-cyan)"/>
+    </g>
+    <g class="float-alt">
+      <rect width="1200" height="260" fill="url(#glow-emerald)"/>
+    </g>
+    <rect width="1200" height="260" fill="url(#glow-indigo)"/>
+
+    <!-- Soft decorative wave -->
+    <path d="M0 218 C 220 185, 420 245, 660 212 C 880 182, 1040 232, 1200 202 L 1200 260 L 0 260 Z" fill="url(#wave-1)"/>
+
+    <!-- Subtle corner decorative brackets -->
+    <g opacity="0.28" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round">
+      <path d="M 36 46 L 36 32 L 50 32"/>
+      <path d="M 1164 214 L 1164 228 L 1150 228"/>
+    </g>
+
+    <!-- Top status pill -->
+    <g transform="translate(502, 46)">
+      <rect x="0" y="0" width="196" height="28" rx="14" fill="#1E293B" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <circle class="pulse-dot" cx="18" cy="14" r="4" fill="#34D399"/>
+      <text x="31" y="18" fill="#CBD5E1" font-size="12" class="mono">@notwoguge-dev</text>
+    </g>
+
+    <!-- Main heading -->
+    <text x="600" y="136" text-anchor="middle" font-size="52" fill="url(#title-grad)" class="title">
+      Hi, I'm yanggggg
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="178" text-anchor="middle" font-size="19" fill="#94A3B8" class="subtitle">
+      Indie Developer · 独立开发者  ·  Building Practical &amp; Lightweight Tools
+    </text>
+
+    <!-- Subtle code accent bottom-right -->
+    <text x="1142" y="232" text-anchor="end" font-size="11.5" fill="#475569" class="mono">
+      &lt;craft&gt; simple · useful · ship &lt;/craft&gt;
+    </text>
+  </g>
+
+  <!-- Rounded border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="20" stroke="url(#border-grad)" stroke-width="1.5"/>
+</svg>
